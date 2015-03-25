@@ -67,7 +67,8 @@ Byte 2 = `0x15` : `21` (Dec)
 Byte 3 = `0xB8` : `184` (Dec)  
 Byte 4 = `0x2C` : `44` (Dec)  
 
-Raw Data = `(Byte 2) + (Byte 3 x 256) + (Byte 4 x 65536)`
+Raw Data =  
+`(Byte 2) + (Byte 3 x 256) + (Byte 4 x 65536)`  
 `21 + 47.104 + 2.883.584 = 2.930.709`
 
 Data
